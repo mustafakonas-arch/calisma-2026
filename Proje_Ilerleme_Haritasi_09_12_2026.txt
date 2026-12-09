@@ -1,0 +1,67 @@
+================================================================================
+              YAPAY ZEKA & VS CODE PROJE ILERLEME HARITASI VE MENU
+              Tarih: 09.12.2026 | Kullanici: mustafakonas-arch
+================================================================================
+
+GENEL ILERLEME DURUMU: [██████████████░░░░░░] %70 TAMAMLANDI
+--------------------------------------------------------------------------------
+[✅] Tamamlandi   |   [🟡] Istege Bagli / Beklemede   |   [🔵] Siradaki Adim
+
+
+================================================================================
+🟢 1. BOLUM: TEMEL ALTYAPI VE KURULUMLAR (%100 TAMAMLANDI)
+================================================================================
+  [✅] 1.1. Visual Studio Code (VS Code) bilgisayara kuruldu.
+  [✅] 1.2. Masaustunde 'YENI CALISMA ALANIM' klasoru acildi ve guven izni verildi.
+  [✅] 1.3. Git altyapi motoru bilgisayara kuruldu.
+  [✅] 1.4. Git kullanici imzasi (mustafakonas-arch) terminalden tanimlandi.
+  [✅] 1.5. Ucretsiz GitHub bulut hesabi acildi ve VS Code ile eslestirildi.
+
+
+================================================================================
+🟢 2. BOLUM: YAPAY ZEKA BEYNI VE OTONOM DOSYA URETIMI (%100 TAMAMLANDI)
+================================================================================
+  [✅] 2.1. Cline otonom yapay zeka ajani eklentisi aktiflestirildi.
+  [✅] 2.2. Ucretsiz Google Gemini API anahtari (gemini-3.5-pro / flash-lite) baglandi.
+  [✅] 2.3. Ilk otonom komut calistirildi ve 'ilk_notum.txt' dosyasi uretildi.
+
+
+================================================================================
+🟢 3. BOLUM: BILGISAYAR & TELEFON BULUT SENKRONIZASYONU (%100 TAMAMLANDI)
+================================================================================
+  [✅] 3.1. Calisma klasoru 'mustafakonas-arch/calisma-2026' gizli deposuna yuklendi.
+  [✅] 3.2. Telefondan 'vscode.dev' adresi uzerinden GitHub girisi yapildi.
+  [✅] 3.3. Bilgisayardaki 'ilk_notum.txt' dosyasi telefondan canli goruntulendi.
+
+
+================================================================================
+🟡 4. BOLUM: ILERI SEVIYE YAPAY ZEKA SECENEKLERI (ISTEGE BAGLI / UCRETSIZ)
+================================================================================
+  [🟡] 4.1. Claude API Baglantisi ($5 bakiyeli) -> Ucretli oldugu icin atlandi.
+  [🟡] 4.2. Ucretsiz Claude Yontemi -> Tarayicidan claude.ai + Kopyala/Yapistir.
+  [🟡] 4.3. Ucretsiz Alternatif Modeller -> OpenRouter (:free) anahtari ekleme.
+
+
+================================================================================
+🔵 5. BOLUM: YARINKI HEDEFLER VE PRATIK PROJELER (SIRADAKI ASAMALAR)
+================================================================================
+  [🔵] 5.1. GOREV 1: Cift Yonlu Canli Senkronizasyon Pratigi
+            -> Telefondan dosyaya not ekleyip bilgisayara cekme (Sync Changes).
+
+  [🔵] 5.2. GOREV 2: Ilk Gercek Uygulama (Kisisel Not & Gorev Takip Web Sayfasi)
+            -> Hem bilgisayarda hem telefonda calisan sik bir 'index.html' uretimi.
+
+  [🔵] 5.3. GOREV 3: Hibrit Calisma Alani (Metin Notlari + Hesaplama Tablosu)
+            -> Tek proje icinde duzenli notlar ve hesap tablolarinin birlestirilmesi.
+
+
+================================================================================
+KULLANIM NOTU (YARIN DEVAM EDERKEN)
+================================================================================
+1. Bu dosyayi masaustundeki 'YENI CALISMA ALANIM' klasorunun icine kaydedin.
+2. VS Code icinde sol menuden Cline'i (robot simgesi) acip su komutu verin:
+   "Bu klasordeki Proje_Ilerleme_Haritasi_09_12_2026.txt dosyasini oku ve
+    5. Bolumdeki 5.1 numarali gorevle devam edelim."
+3. Yeni bir sohbet penceresinde devam etmek isterseniz bu .txt dosyasini
+   sohbete yuklemeniz yeterlidir.
+================================================================================
